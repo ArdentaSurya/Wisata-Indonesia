@@ -37,7 +37,7 @@ if(isset($_SESSION['username'])){
                         <div class="card-body">
                             <div class="text-center mb-3">
                                 <i class="bi bi-person-circle h1 display-4"></i>
-                                <p>Wisata Indonesia</p>
+                                <p>Welcome To Wisata Indonesia</p>
                                 <hr/>
                             </div>
                             <form action="" method="post" id="loginForm">
